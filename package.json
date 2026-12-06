@@ -1,0 +1,25 @@
+{
+  "name": "ddd-roadmap",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vitepress dev site",
+    "build": "node scripts/validate-content.mjs && vitepress build site",
+    "preview": "vitepress preview site",
+    "test": "vitest run",
+    "validate": "node scripts/validate-content.mjs"
+  },
+  "devDependencies": {
+    "gray-matter": "^4.0.3",
+    "mermaid": "^11.17.2",
+    "typescript": "^7.0.2",
+    "vitepress": "^1.6.4",
+    "vitepress-plugin-mermaid": "^2.0.17",
+    "vitest": "^5.1.0",
+    "vue": "^3.5.44"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "esbuild@0.21.5": true
+  }
+}

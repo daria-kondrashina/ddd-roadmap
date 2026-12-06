@@ -1,0 +1,238 @@
+/* ---------- Токены ---------- */
+:root {
+  --sa-brand: #7f42e1;
+  --sa-brand-hover: #6a2fd0;
+  --sa-brand-soft: #e7dbfd;
+  --sa-surface: #f4f4f4;
+  --sa-line: #eeeeee;
+  --sa-ink: #191919;
+  --sa-ink-2: #6e6e6e;
+  --sa-on-brand: #ffffff;
+  --sa-nav: #7f42e1;
+
+  --vp-font-family-base: 'Onest', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --vp-c-brand-1: var(--sa-brand);
+  --vp-c-brand-2: var(--sa-brand-hover);
+  --vp-c-brand-3: var(--sa-brand);
+  --vp-c-brand-soft: rgba(127, 66, 225, 0.14);
+  --vp-c-text-1: var(--sa-ink);
+  --vp-c-text-2: var(--sa-ink-2);
+  --vp-c-divider: var(--sa-line);
+  --vp-c-bg-soft: var(--sa-surface);
+  --vp-button-brand-bg: var(--sa-brand);
+  --vp-button-brand-hover-bg: var(--sa-brand-hover);
+  --vp-nav-height: 64px;
+}
+
+.dark {
+  --sa-brand: #a77bf0;
+  --sa-brand-hover: #b994f4;
+  --sa-brand-soft: #3a2a5c;
+  --sa-surface: #202127;
+  --sa-line: #2e2e32;
+  --sa-ink: #ececf1;
+  --sa-ink-2: #a0a0aa;
+  --sa-on-brand: #ffffff;
+  --vp-c-brand-soft: rgba(167, 123, 240, 0.18);
+}
+
+/* ---------- Типографика ---------- */
+body {
+  font-weight: 400;
+}
+
+.vp-doc p,
+.vp-doc li {
+  font-weight: 400;
+  line-height: 1.7;
+}
+
+.vp-doc h1,
+.vp-doc h2,
+.vp-doc h3 {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.vp-doc h1 {
+  font-size: 44px;
+  line-height: 1.1;
+}
+
+.vp-doc h2 {
+  font-size: 28px;
+  border-top: none;
+  margin-top: 40px;
+}
+
+@media (max-width: 768px) {
+  .vp-doc h1 {
+    font-size: 32px;
+  }
+  .vp-doc h2 {
+    font-size: 24px;
+  }
+}
+
+/* ---------- Шапка: фирменная заливка ---------- */
+.VPNav,
+.VPNavBar,
+.VPNavBar.has-sidebar .content,
+.VPNavBar .wrapper,
+.VPNavBar:not(.home) .content-body,
+.VPNavBar .content-body,
+.VPNavBar .title,
+.VPNavBar.has-sidebar .title {
+  background-color: var(--sa-nav) !important;
+}
+
+.VPNavBar .divider-line,
+.VPNavBar .divider {
+  display: none;
+}
+
+.VPNavBar .title,
+.VPNavBar .VPNavBarTitle .title,
+.VPNavBar .VPNavBarMenuLink,
+.VPNavBar .VPSocialLink,
+.VPNavBar .VPNavBarExtra .button,
+.VPNavBar .VPNavBarHamburger .container span {
+  color: var(--sa-on-brand) !important;
+}
+
+.VPNavBar .VPNavBarHamburger .top,
+.VPNavBar .VPNavBarHamburger .middle,
+.VPNavBar .VPNavBarHamburger .bottom {
+  background-color: var(--sa-on-brand) !important;
+}
+
+.VPNavBarTitle .title {
+  font-weight: 700;
+  font-size: 20px;
+  border-bottom: none !important;
+}
+
+.VPNavBarTitle .title small {
+  font-weight: 400;
+  font-size: 13px;
+  opacity: 0.85;
+  margin-left: 6px;
+}
+
+.VPNavBar .DocSearch-Button {
+  background: rgba(255, 255, 255, 0.16) !important;
+  border-radius: 8px;
+}
+
+.VPNavBar .DocSearch-Button .DocSearch-Search-Icon,
+.VPNavBar .DocSearch-Button .DocSearch-Button-Placeholder {
+  color: var(--sa-on-brand) !important;
+}
+
+.VPNavBar .DocSearch-Button-Key {
+  color: var(--sa-on-brand) !important;
+  border-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.VPNavBar .VPSwitchAppearance {
+  background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Мобильная полоса под шапкой (кнопка «Меню») */
+.VPLocalNav {
+  background-color: var(--vp-c-bg) !important;
+  border-bottom: 1px solid var(--sa-line);
+}
+
+/* ---------- Сайдбар ---------- */
+.VPSidebar {
+  border-right: 1px solid var(--sa-line);
+}
+
+.VPSidebarItem.level-0 > .item > .text,
+.VPSidebarItem.level-0 > .item .text {
+  font-weight: 600;
+}
+
+.VPSidebarItem .link {
+  border-radius: 8px;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+
+.VPSidebarItem.is-active > .item > .link {
+  background: var(--sa-brand-soft);
+}
+
+.VPSidebarItem.is-active > .item > .link > .text {
+  color: var(--sa-brand) !important;
+  font-weight: 600;
+}
+
+.VPSidebarItem.level-1 .item .indicator {
+  display: none;
+}
+
+/* ---------- Вопросы (details) ---------- */
+.vp-doc .custom-block.details {
+  background: var(--sa-surface);
+  border: none;
+  border-radius: 12px;
+  padding: 14px 20px;
+  margin: 10px 0;
+}
+
+.vp-doc .custom-block.details summary {
+  font-weight: 600;
+  margin: 0;
+  cursor: pointer;
+}
+
+.vp-doc .custom-block.details[open] summary {
+  margin-bottom: 10px;
+}
+
+/* ---------- Блоки tip/warning ---------- */
+.vp-doc .custom-block {
+  border-radius: 12px;
+}
+
+/* ---------- Таблицы ---------- */
+/* VitePress делает таблицу display:block со скроллом — сохраняем горизонтальную прокрутку на телефоне */
+.vp-doc table {
+  border-radius: 12px;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ---------- Кнопки на главной ---------- */
+.VPButton {
+  border-radius: 12px !important;
+}
+
+/* ---------- Отметки выполненных дней в сайдбаре ---------- */
+.VPSidebar a.link.sa-done .text {
+  color: var(--sa-ink-2);
+}
+
+.VPSidebar a.link.sa-done .text::before {
+  content: '✓';
+  color: var(--sa-brand);
+  font-weight: 700;
+  margin-right: 6px;
+}
+
+@media (max-width: 768px) {
+  .VPNavBarTitle .title small {
+    display: none;
+  }
+}
+
+/* ---------- Блок «Зачем вам это» ---------- */
+.vp-doc .custom-block.tip {
+  border: none;
+  background: var(--sa-brand-soft);
+}
+.dark .vp-doc .custom-block.tip {
+  color: var(--sa-ink);
+}
